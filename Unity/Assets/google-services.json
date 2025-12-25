@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "193923921830",
+    "project_id": "ar-project-934ff",
+    "storage_bucket": "ar-project-934ff.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:193923921830:android:f16beca220ac7d59ca8167",
+        "android_client_info": {
+          "package_name": "com.DefaultCompany.CardInfo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC68o5jL5DGt3nIqs67UTgjK0OjOd7rsJw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:193923921830:android:c89154f7d8641706ca8167",
+        "android_client_info": {
+          "package_name": "com.travelland.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC68o5jL5DGt3nIqs67UTgjK0OjOd7rsJw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
